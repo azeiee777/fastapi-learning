@@ -1,3 +1,6 @@
 fastapi
 uvicorn
 pydantic
+
+# chatgpt thread
+https://chatgpt.com/g/g-p-6925d016db588191983638a214219014/c/6925d072-2f9c-8320-8687-71e4cc9ba993
